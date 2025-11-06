@@ -1,0 +1,6 @@
+.vs/*
+Web/appsettings.Development.json
+Web/Web.csproj.user
+Web/bin/*
+Web/obj/*
+Web/Properties/PublishProfiles/*
